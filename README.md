@@ -1,135 +1,127 @@
-# Beginner HTML Multi-Page Website
+# HTML & CSS Fundamentals
 
-![HTML](https://img.shields.io/badge/HTML-Project-orange)
-![Beginner](https://img.shields.io/badge/Level-Beginner-green)
-![Status](https://img.shields.io/badge/Project-Active-blue)
-     
-This repository contains a beginner-level multi-page website created while learning the fundamentals of web development using HTML.
-     
-## Project Overview 
-    
-This project demonstrates the basic structure of a simple website using HTML.  
-It includes multiple pages connected through navigation links to understand how web pages interact with each other.
+![HTML5](https://img.shields.io/badge/HTML5-Markup-orange)
+![CSS3](https://img.shields.io/badge/CSS3-Styling-blue)
+![Level](https://img.shields.io/badge/Level-Beginner-green)
+![Status](https://img.shields.io/badge/Status-Learning%20%26%20Practicing-yellow)
 
-The goal of this project is to build a strong foundation in web development by practicing HTML page structure, hyperlinks, and basic content organization.
-    
-## Website Preview
-  
-### Home Page
-![Home Page](images/homepage-preview.png)
+A beginner-friendly repository documenting my journey of learning **HTML and CSS** through practical examples, exercises, and mini-projects.
 
-### About Page
-![About Page](images/about-preview.png)
+The purpose of this repository is to understand the fundamentals of frontend web development by writing code, experimenting with layouts, and building small web pages.
 
-### Contact Page
-![Contact Page](images/contact-preview.png)
+## About This Repository
 
-## Pages Included
+This repository is organized into individual folders, with each folder covering a specific HTML or CSS concept.
 
-- Home Page (index.html)
-- About Page (about.html)
-- Contact Page (contact.html)
+It starts with a basic HTML website and gradually explores CSS styling, layout techniques, responsive design, animations, and practical mini-projects.
 
-## Project Structure
+## Learning Modules
 
-**html-webpage-beginner**
+| Folder | Topic | Concepts |
+|---|---|---|
+| `00-html-website` | HTML Website | Multi-page structure and navigation |
+| `01-selectors` | CSS Selectors | Element, class, and ID selectors |
+| `02-colors-and-backgrounds` | Colors & Backgrounds | CSS colors and background properties |
+| `03-box-model` | CSS Box Model | Margin, padding, border, and content |
+| `04-typography` | Typography | Fonts, text styling, and alignment |
+| `05-flexbox` | Flexbox | Flexible layouts and alignment |
+| `06-css-grid` | CSS Grid | Grid-based layouts |
+| `07-positioning` | Positioning | CSS position properties |
+| `08-navigation-bar` | Navigation Bar | Navigation layout and styling |
+| `09-cards` | Cards | Card components and layouts |
+| `10-forms` | Forms | HTML forms and CSS styling |
+| `11-responsive-design` | Responsive Design | Media queries and adaptable layouts |
+| `12-animations-and-transitions` | Animations & Transitions | CSS transitions and animations |
 
-- 📄 **index.html**
-  - Main homepage of the website
-  - Contains introduction and navigation links
+## Mini Projects
 
-- 📄 **about.html**
-  - Provides academic details
-  - Includes semester, subjects, and learning journey
+Practical projects created while learning HTML and CSS:
 
-- 📄 **contact.html**
-  - Contains contact references
-  - Includes LinkedIn, GitHub, and other links
+1. **Portfolio Website** — A beginner-level personal portfolio webpage.
+2. **Login Page** — A simple login page layout.
 
-- 📘 **README.md**
-  - Documentation explaining the project
-
-- 📜 **LICENSE**
-  - Defines project usage permissions
-
-- 🚫 **.gitignore**
-  - Specifies files that Git should ignore
-
-- 📁 **images/**
-  - Folder containing images used in the project
-
-  - 🖼 **web-dev.png**  
-    Development themed image used in the website
-
-  - 🖼 **homepage-preview.png**  
-    Screenshot preview of the homepage
-
-  - 🖼 **about-preview.png**  
-    Screenshot preview of the about page
-
-  - 🖼 **contact-preview.png**  
-    Screenshot preview of the contact page
-      
+Location: `13-mini-projects/`
 
 ## Technologies Used
 
-- HTML5 (Beginner Level)
+- HTML5
+- CSS3
+- Visual Studio Code
+- Git and GitHub
 
-Note: CSS and JavaScript will be added in future projects as part of my learning journey.
+## Repository Structure
+
+```text
+html-css-fundamentals/
+│
+├── 00-html-website/
+├── 01-selectors/
+├── 02-colors-and-backgrounds/
+├── 03-box-model/
+├── 04-typography/
+├── 05-flexbox/
+├── 06-css-grid/
+├── 07-positioning/
+├── 08-navigation-bar/
+├── 09-cards/
+├── 10-forms/
+├── 11-responsive-design/
+├── 12-animations-and-transitions/
+│
+├── 13-mini-projects/
+│   └── 01-portfolio-website/
+│       └── 02-login-page/
+│
+├── README.md
+├── LICENSE
+└── .gitignore
+```
+
+## How to Run
+
+1. Clone or download this repository.
+2. Open the desired module folder.
+3. Open its `index.html` file in a web browser.
+4. Experiment with the HTML and CSS code.
+
+For the initial multi-page website, open `00-html-website/index.html`.
+
+## Learning Outcomes
+
+Through this repository, I am practicing:
+
+- Writing structured HTML documents.
+- Applying CSS selectors and styling properties.
+- Understanding the CSS box model.
+- Creating layouts using Flexbox and Grid.
+- Working with positioning and navigation.
+- Building forms and card layouts.
+- Making webpages responsive.
+- Adding animations and transitions.
+- Organizing frontend learning projects using Git and GitHub.
 
 ## About Me
 
-I am currently a **2nd semester BCA student at Galgotias University** specializing in **Artificial Intelligence and Machine Learning**.
+I am a BCA student specializing in Artificial Intelligence and Machine Learning at Galgotias University.
 
-I am actively learning programming, database management, and web development while building projects and maintaining my GitHub portfolio.
+I am building my programming and development skills through consistent practice and hands-on projects.
 
-## Skills I Am Learning
+## Future Learning Goals
 
-- C Programming
-- C++ Programming
-- HTML
-- MySQL
-- Git & GitHub
-
-## Learning Goals
-
-This project helped me understand:
-
-- HTML document structure
-- Creating multiple web pages
-- Linking pages using navigation
-- Organizing files in a project
-
-## Live Website
-
-You can view the live version of this project here:
-
-https://im-princesharma.github.io/html-webpage-beginner
-
-## How to Run This Project
-
-1. Download or clone the repository
-2. Open the project folder
-3. Open `index.html` in any web browser
-
-## Future Improvements
-
-Planned improvements for upcoming projects include:
-
-- Adding CSS for webpage styling
-- Implementing JavaScript for interactivity
-- Learning responsive web design
-- Building full-stack web development projects
-
-## Project Highlights
-
-- Built using pure HTML
-- Multi-page website structure
-- Navigation between pages
-- Beginner-friendly project
-- First step toward frontend development
+- Strengthen HTML and CSS fundamentals.
+- Learn JavaScript.
+- Build more interactive frontend projects.
+- Explore modern frontend development.
+- Improve project quality and responsive design.
 
 ## Author
 
-Prince Sharma  
-BCA Student | Aspiring Software Developer
+**Prince Sharma**
+
+BCA Student | AI & ML Specialization | Aspiring Software Developer
+
+GitHub: [@im-princesharma](https://github.com/im-princesharma)
+
+---
+
+*Learning step by step, building through practice.*
