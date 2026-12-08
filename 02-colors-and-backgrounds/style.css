@@ -1,160 +1,214 @@
+@'
 /*
 ==================================================
 Title   : CSS Colors and Backgrounds
+Purpose : Demonstrate CSS colors and backgrounds.
 
-Purpose :
-Demonstrate CSS color formats and
-background styling techniques.
+Concepts Covered :
+- Named, HEX, RGB, RGBA, HSL and HSLA colors
+- Background colors and gradients
+- Background images and image properties
+- Background shorthand
 
-Working :
-1. Style webpage using different colors.
-2. Demonstrate Named Colors.
-3. Demonstrate HEX Colors.
-4. Demonstrate RGB Colors.
-5. Demonstrate RGBA Colors.
-6. Apply Background Colors.
-7. Create Linear Gradient.
-8. Create Radial Gradient.
-
-Learning Outcome :
-• Understand CSS color formats.
-• Learn background customization.
-• Build visually appealing webpages.
-
-Author      : Prince Sharma
-Repository  : html-css-fundamentals
-Module      : 02-colors-and-backgrounds
+Author     : Prince Sharma
+Repository : html-css-fundamentals
+Module     : 02-colors-and-backgrounds
 ==================================================
 */
 
 /* Universal Selector */
-
-*{
-
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-/* Body */
-
-body{
-
-    font-family:Arial, Helvetica, sans-serif;
-
-    background:#f5f5f5;
-
-    padding:30px;
-
-    line-height:1.8;
-
+/* Body Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+    line-height: 1.7;
 }
 
-/* Headings */
-
-h1{
-
-    text-align:center;
-
-    margin-bottom:20px;
-
-    color:#2c3e50;
-
+/* Page Header */
+.page-header {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
 }
 
-h2{
-
-    margin:20px 0 10px;
-
+.page-header h1 {
+    margin-bottom: 8px;
 }
 
-/* Introduction */
-
-.intro{
-
-    text-align:center;
-
-    margin-bottom:20px;
-
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
 }
 
-/* Common Box */
-
-div{
-
-    padding:20px;
-
-    border-radius:8px;
-
-    margin-bottom:15px;
-
-    font-weight:bold;
-
+/* Common Section */
+.demo-section {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
 }
 
-/* Named Color */
-
-.named-color{
-
-    background:skyblue;
-
-    color:black;
-
+.demo-section h2 {
+    color: #1e40af;
+    margin-bottom: 15px;
 }
 
-/* HEX Color */
-
-.hex-color{
-
-    background:#3498db;
-
-    color:white;
-
+/* Common Color Box */
+.color-box {
+    padding: 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-bottom: 10px;
 }
 
-/* RGB Color */
-
-.rgb-color{
-
-    background:rgb(46,204,113);
-
-    color:white;
-
+/* 1. Named Color */
+.named-color {
+    background-color: skyblue;
+    color: black;
 }
 
-/* RGBA Color */
-
-.rgba-color{
-
-    background:rgba(231,76,60,0.7);
-
-    color:white;
-
+/* 2. HEX Color */
+.hex-color {
+    background-color: #3498db;
+    color: white;
 }
 
-/* Linear Gradient */
-
-.linear-gradient{
-
-    background:linear-gradient(to right,#3498db,#8e44ad);
-
-    color:white;
-
+/* 3. RGB Color */
+.rgb-color {
+    background-color: rgb(46, 204, 113);
+    color: white;
 }
 
-/* Radial Gradient */
-
-.radial-gradient{
-
-    background:radial-gradient(circle,#2ecc71,#16a085);
-
-    color:white;
-
+/* 4. RGBA Color */
+.rgba-color {
+    background-color: rgba(231, 76, 60, 0.7);
+    color: white;
 }
 
-hr{
-
-    margin:20px 0;
-
+/* 5. HSL Color */
+.hsl-color {
+    background-color: hsl(280, 70%, 55%);
+    color: white;
 }
+
+/* 6. HSLA Color */
+.hsla-color {
+    background-color: hsla(35, 90%, 50%, 0.7);
+    color: white;
+}
+
+/* 7. Background Color */
+.background-color {
+    background-color: #dbeafe;
+    color: #1e40af;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+/* 8. Linear Gradient */
+.linear-gradient {
+    background: linear-gradient(to right, #2563eb, #9333ea);
+    color: white;
+    padding: 35px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* 9. Radial Gradient */
+.radial-gradient {
+    background: radial-gradient(circle, #4ade80, #047857);
+    color: white;
+    padding: 35px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* 10. Background Image */
+.background-image {
+    background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 2px 2px 5px black;
+    border-radius: 8px;
+}
+
+/* 11. Background Repeat */
+.background-repeat {
+    background-color: #e2e8f0;
+    background-image: url("https://www.transparenttextures.com/patterns/cubes.png");
+    background-repeat: repeat;
+    min-height: 150px;
+    padding: 25px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* 12. Background Shorthand */
+.background-shorthand {
+    background: linear-gradient(135deg, #0f766e, #164e63) center / cover no-repeat;
+    color: white;
+    min-height: 130px;
+    padding: 25px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+}
+
+/* Note */
+.note {
+    margin-top: 12px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Footer */
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        width: 94%;
+        margin: 18px auto;
+    }
+
+    .demo-section {
+        padding: 16px;
+    }
+
+    .page-header {
+        padding: 25px 15px;
+    }
+
+    .background-image {
+        min-height: 180px;
+        font-size: 18px;
+    }
+}
+'@ | Set-Content .\02-colors-and-backgrounds\style.css -Encoding utf8

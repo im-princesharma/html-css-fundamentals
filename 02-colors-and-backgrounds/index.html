@@ -1,31 +1,31 @@
+@'
 <!--
 ==================================================
 Title   : CSS Colors and Backgrounds
+Purpose : Demonstrate CSS color formats and
+          background styling properties.
 
-Purpose :
-Demonstrate different CSS color formats and
-background styling properties.
-
-Working :
-1. Create various HTML elements.
-2. Apply Named Colors.
-3. Apply HEX Colors.
-4. Apply RGB Colors.
-5. Apply RGBA Colors.
-6. Apply Background Colors.
-7. Apply Linear Gradient.
-8. Apply Radial Gradient.
-9. Observe the visual appearance.
+Concepts Covered :
+1. Named Colors
+2. HEX Colors
+3. RGB and RGBA Colors
+4. HSL and HSLA Colors
+5. Background Colors
+6. Linear and Radial Gradients
+7. Background Images
+8. Background Size and Position
+9. Background Repeat
+10. Background Shorthand
 
 Learning Outcome :
-• Learn CSS color formats.
-• Understand background styling.
-• Improve webpage appearance.
-• Build attractive web interfaces.
+- Understand different CSS color formats.
+- Apply colors and gradients.
+- Control background images.
+- Create visually attractive web sections.
 
-Author      : Prince Sharma
-Repository  : html-css-fundamentals
-Module      : 02-colors-and-backgrounds
+Author     : Prince Sharma
+Repository : html-css-fundamentals
+Module     : 02-colors-and-backgrounds
 ==================================================
 -->
 
@@ -33,90 +33,116 @@ Module      : 02-colors-and-backgrounds
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CSS Colors and Backgrounds</title>
-
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
-    <h1>CSS Colors & Backgrounds</h1>
+    <header class="page-header">
+        <h1>CSS Colors & Backgrounds</h1>
+        <p>Explore different CSS colors and background properties.</p>
+    </header>
 
-    <p class="intro">
+    <main class="container">
 
-        CSS provides multiple ways to define colors
-        and create beautiful webpage backgrounds.
+        <section class="demo-section">
+            <h2>1. Named Colors</h2>
+            <div class="color-box named-color">
+                This box uses the named color skyblue.
+            </div>
+        </section>
 
-    </p>
+        <section class="demo-section">
+            <h2>2. HEX Colors</h2>
+            <div class="color-box hex-color">
+                This box uses HEX color #3498db.
+            </div>
+        </section>
 
-    <hr>
+        <section class="demo-section">
+            <h2>3. RGB Colors</h2>
+            <div class="color-box rgb-color">
+                This box uses RGB color values.
+            </div>
+        </section>
 
-    <h2>Named Color</h2>
+        <section class="demo-section">
+            <h2>4. RGBA Colors</h2>
+            <div class="color-box rgba-color">
+                This box uses RGBA with transparency.
+            </div>
+        </section>
 
-    <div class="named-color">
+        <section class="demo-section">
+            <h2>5. HSL Colors</h2>
+            <div class="color-box hsl-color">
+                This box uses HSL color values.
+            </div>
+        </section>
 
-        This box uses a Named Color.
+        <section class="demo-section">
+            <h2>6. HSLA Colors</h2>
+            <div class="color-box hsla-color">
+                This box uses HSLA with transparency.
+            </div>
+        </section>
 
-    </div>
+        <section class="demo-section">
+            <h2>7. Background Color</h2>
+            <div class="background-color">
+                This section uses background-color.
+            </div>
+        </section>
 
-    <hr>
+        <section class="demo-section">
+            <h2>8. Linear Gradient</h2>
+            <div class="linear-gradient">
+                Linear Gradient Background
+            </div>
+        </section>
 
-    <h2>HEX Color</h2>
+        <section class="demo-section">
+            <h2>9. Radial Gradient</h2>
+            <div class="radial-gradient">
+                Radial Gradient Background
+            </div>
+        </section>
 
-    <div class="hex-color">
+        <section class="demo-section">
+            <h2>10. Background Image</h2>
+            <div class="background-image">
+                Background Image Example
+            </div>
+            <p class="note">
+                This example uses an online image to demonstrate
+                background-image, cover, center and no-repeat.
+            </p>
+        </section>
 
-        This box uses a HEX Color.
+        <section class="demo-section">
+            <h2>11. Background Repeat</h2>
+            <div class="background-repeat">
+                Background image repeats in this area.
+            </div>
+        </section>
 
-    </div>
+        <section class="demo-section">
+            <h2>12. Background Shorthand</h2>
+            <div class="background-shorthand">
+                Background shorthand combines multiple background
+                properties into one declaration.
+            </div>
+        </section>
 
-    <hr>
+    </main>
 
-    <h2>RGB Color</h2>
-
-    <div class="rgb-color">
-
-        This box uses an RGB Color.
-
-    </div>
-
-    <hr>
-
-    <h2>RGBA Color</h2>
-
-    <div class="rgba-color">
-
-        This box uses an RGBA Color
-        with transparency.
-
-    </div>
-
-    <hr>
-
-    <h2>Linear Gradient</h2>
-
-    <div class="linear-gradient">
-
-        Linear Gradient Background
-
-    </div>
-
-    <hr>
-
-    <h2>Radial Gradient</h2>
-
-    <div class="radial-gradient">
-
-        Radial Gradient Background
-
-    </div>
+    <footer>
+        <p>CSS Colors & Backgrounds | HTML & CSS Fundamentals</p>
+    </footer>
 
 </body>
-
 </html>
+'@ | Set-Content .\02-colors-and-backgrounds\index.html -Encoding utf8
