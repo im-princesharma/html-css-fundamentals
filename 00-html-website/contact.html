@@ -1,4 +1,4 @@
-
+@'
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,20 +7,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-        content="Contact Prince Sharma and explore his GitHub and LinkedIn profiles.">
+        content="Connect with Prince Sharma through GitHub, LinkedIn, X and email.">
 
     <title>Contact | Prince Sharma</title>
 
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
 <body>
 
-    <!-- Header Section -->
     <header>
-        <h1>Contact Information</h1>
+        <h1>Let's Connect</h1>
 
-        <!-- Navigation Menu -->
         <nav>
             <a href="index.html">Home</a>
             <a href="about.html">About Me</a>
@@ -28,50 +30,71 @@
         </nav>
     </header>
 
-    <!-- Main Content -->
     <main>
 
-        <section class="content-card">
+        <section class="content-card contact-section">
 
-            <h2>Let's Connect</h2>
+            <h2>Get in Touch</h2>
 
             <p>
-                If you would like to connect with me or follow my
-                learning journey, you can visit my profiles below.
+                Thank you for visiting my website!
+                Feel free to connect with me through my professional
+                profiles or send me an email.
             </p>
 
-            <ul class="contact-list">
+            <div class="social-links">
 
-                <li>
-                    <strong>GitHub:</strong>
-                    <a href="https://github.com/im-princesharma"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Visit my GitHub profile
-                    </a>
-                </li>
+                <a href="https://github.com/im-princesharma"
+                   class="social-card"
+                   target="_blank"
+                   rel="noopener noreferrer">
 
-                <li>
-                    <strong>LinkedIn:</strong>
-                    <a href="https://www.linkedin.com/in/prince-sharma-70b2893a7/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Connect with me on LinkedIn
-                    </a>
-                </li>
+                    <i class="fa-brands fa-github"></i>
 
-                <li>
-                    <strong>Email:</strong>
-                    <a href="mailto:YOUR_EMAIL@example.com">
-                        Send me an email
-                    </a>
-                    <p class="small-note">
-                        Replace YOUR_EMAIL@example.com with your
-                        correct email address.
-                    </p>
-                </li>
+                    <span>GitHub</span>
 
-            </ul>
+                    <small>Explore my projects and code</small>
+
+                </a>
+
+                <a href="https://www.linkedin.com/in/prince-sharma-70b2893a7/"
+                   class="social-card"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <i class="fa-brands fa-linkedin"></i>
+
+                    <span>LinkedIn</span>
+
+                    <small>Connect professionally</small>
+
+                </a>
+
+                <a href="https://x.com/_iPrinceSharma"
+                   class="social-card"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <i class="fa-brands fa-x-twitter"></i>
+
+                    <span>X (Twitter)</span>
+
+                    <small>Follow my updates</small>
+
+                </a>
+
+                <a href="mailto:iprincesharma17@gmail.com"
+                   class="social-card">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <span>Email</span>
+
+                    <small>Send me a message</small>
+
+                </a>
+
+            </div>
 
         </section>
 
@@ -80,19 +103,18 @@
             <h2>About My Interests</h2>
 
             <p>
-                I am interested in learning new technologies,
-                developing programming skills, building practical
-                projects, and exploring Artificial Intelligence
-                and Machine Learning.
+                I am a BCA student specializing in Artificial Intelligence
+                and Machine Learning. I enjoy learning programming,
+                exploring web development, and building practical projects.
             </p>
 
             <p>
-                I will continue adding new projects involving
-                HTML, CSS, programming, and databases to my
-                GitHub profile as I learn.
+                I am currently developing my skills in C, C++, HTML, CSS
+                and MySQL while continuously exploring new technologies.
             </p>
 
             <a href="index.html" class="hero-button">
+                <i class="fa-solid fa-house"></i>
                 Back to Home
             </a>
 
@@ -100,10 +122,10 @@
 
     </main>
 
-    <!-- Footer -->
     <footer>
         <p>&copy; 2026 Prince Sharma. Created while learning HTML and CSS.</p>
     </footer>
 
 </body>
 </html>
+'@ | Set-Content .\00-html-website\contact.html -Encoding utf8
