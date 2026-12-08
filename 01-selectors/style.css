@@ -1,104 +1,191 @@
+@'
 /*
 ==================================================
 Title   : CSS Selectors
-Purpose : Demonstrate different CSS selectors.
+Purpose : Demonstrate commonly used CSS selectors.
 
 Working :
-1. Apply Universal Selector.
-2. Style HTML elements.
-3. Style elements using Class Selector.
-4. Style elements using ID Selector.
-5. Apply Group Selector.
-6. Display the visual difference between
-   each selector.
+1. Apply Universal and Element selectors.
+2. Apply Class, ID and Group selectors.
+3. Apply Descendant and Child selectors.
+4. Apply Attribute selectors.
+5. Apply Pseudo-class selectors.
 
 Learning Outcome :
-- Understand how CSS targets HTML elements.
-- Learn the syntax of commonly used selectors.
-- Build a strong CSS foundation.
+- Understand CSS selector syntax.
+- Learn how to target specific HTML elements.
+- Apply selectors in practical examples.
 
-Author  : Prince Sharma
+Author     : Prince Sharma
 Repository : html-css-fundamentals
-Module : 01-selectors
+Module     : 01-selectors
 ==================================================
 */
 
-/* Universal Selector */
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+/* 1. Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-/* Body */
-
-body{
-    font-family:Arial, Helvetica, sans-serif;
-    background:#f4f4f4;
-    padding:30px;
-    line-height:1.8;
+/* 2. Element Selector */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+    line-height: 1.7;
 }
 
-/* Element Selector */
-
-p{
-    color:#444;
+p {
+    margin-top: 10px;
 }
 
-/* Class Selector */
-
-.highlight{
-
-    background:#fff3cd;
-
-    color:#856404;
-
-    padding:15px;
-
-    border-left:6px solid orange;
-
+/* 3. ID Selector */
+#page-header {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
 }
 
-/* ID Selector */
-
-#special{
-
-    background:#d1ecf1;
-
-    color:#0c5460;
-
-    padding:15px;
-
-    border-left:6px solid #17a2b8;
-
+#page-header h1 {
+    color: white;
+    margin-bottom: 8px;
 }
 
-/* Group Selector */
+/* 4. Class Selector */
+.intro {
+    color: #cbd5e1;
+}
 
-h1,
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.demo-section {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+/* 5. Group Selector */
 h2,
 h3,
-span{
-
-    color:#2c3e50;
-
+h4 {
+    color: #1d4ed8;
 }
 
-div{
-
-    background:white;
-
-    padding:15px;
-
-    margin-top:15px;
-
-    border-radius:8px;
-
+h2 {
+    margin-bottom: 10px;
 }
 
-hr{
-
-    margin:20px 0;
-
+.group-text {
+    color: #475569;
 }
+
+/* 6. Class Selector */
+.highlight {
+    background-color: #fef3c7;
+    color: #92400e;
+    padding: 12px;
+    border-left: 5px solid #f59e0b;
+    border-radius: 5px;
+}
+
+/* 7. ID Selector */
+#special {
+    background-color: #e0f2fe;
+    color: #075985;
+    padding: 12px;
+    border-left: 5px solid #0284c7;
+    border-radius: 5px;
+}
+
+/* 8. Descendant Selector */
+/* Targets every paragraph inside .parent-box */
+.parent-box p {
+    background-color: #ede9fe;
+    color: #5b21b6;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+}
+
+/* 9. Child Selector */
+/* Targets only direct child paragraphs of .child-box */
+.child-box > p {
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* 10. Attribute Selector */
+/* Targets links that have a target attribute */
+a[target] {
+    color: #1d4ed8;
+    font-weight: bold;
+}
+
+/* Targets text input elements */
+input[type="text"] {
+    border: 2px solid #94a3b8;
+    padding: 10px;
+    margin-top: 12px;
+    border-radius: 5px;
+}
+
+/* 11. Pseudo-class Selector */
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+/* Applies when the mouse is over the button */
+button:hover {
+    background-color: #1e40af;
+    transform: translateY(-3px);
+}
+
+/* Applies when an input receives focus */
+input:focus {
+    outline: 2px solid #2563eb;
+    border-color: #2563eb;
+}
+
+/* Footer */
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+/* Responsive Layout */
+@media (max-width: 600px) {
+    .container {
+        width: 94%;
+        margin: 18px auto;
+    }
+
+    .demo-section {
+        padding: 16px;
+    }
+
+    #page-header {
+        padding: 25px 15px;
+    }
+}
+'@ | Set-Content .\01-selectors\style.css -Encoding utf8

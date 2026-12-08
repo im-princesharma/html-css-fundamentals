@@ -1,29 +1,25 @@
+@'
 <!--
 ==================================================
 Title   : CSS Selectors
-Purpose : Demonstrate the fundamental CSS selectors
-          used to style HTML elements.
+Purpose : Demonstrate commonly used CSS selectors.
 
 Working :
-1. Create basic HTML elements.
+1. Create HTML elements and sections.
 2. Link an external CSS stylesheet.
-3. Apply Element Selector.
-4. Apply Class Selector.
-5. Apply ID Selector.
-6. Apply Universal Selector.
-7. Apply Group Selector.
-8. Observe how different selectors target
-   different HTML elements.
+3. Apply Universal, Element, Class, ID and Group selectors.
+4. Apply Descendant and Child selectors.
+5. Apply Attribute selectors.
+6. Apply Pseudo-class selectors.
 
 Learning Outcome :
-- Understand how CSS selects HTML elements.
-- Learn the difference between Element,
-  Class, ID, Universal and Group selectors.
-- Build the foundation for advanced CSS styling.
+- Understand how CSS targets HTML elements.
+- Identify different types of CSS selectors.
+- Apply selectors to style specific elements.
 
-Author  : Prince Sharma
+Author     : Prince Sharma
 Repository : html-css-fundamentals
-Module : 01-selectors
+Module     : 01-selectors
 ==================================================
 -->
 
@@ -31,86 +27,132 @@ Module : 01-selectors
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>01 - CSS Selectors</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors | HTML & CSS Fundamentals</title>
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
-    <h1>CSS Selectors</h1>
+    <header id="page-header">
+        <h1>CSS Selectors</h1>
+        <p class="intro">
+            Learn how CSS selects HTML elements to apply styles.
+        </p>
+    </header>
 
-    <p>
-        CSS Selectors are used to target HTML elements
-        so that styles can be applied efficiently.
-    </p>
+    <main class="container">
 
-    <hr>
+        <section class="demo-section">
+            <h2>1. Element Selector</h2>
+            <p>
+                This paragraph is styled using the element selector.
+                The CSS rule targets every paragraph on the page.
+            </p>
+        </section>
 
-    <!-- Element Selector -->
+        <section class="demo-section">
+            <h2>2. Class Selector</h2>
+            <p class="highlight">
+                This paragraph uses the highlight class.
+                A class selector begins with a dot (.).
+            </p>
+        </section>
 
-    <h2>1. Element Selector</h2>
+        <section class="demo-section">
+            <h2>3. ID Selector</h2>
+            <p id="special">
+                This paragraph uses a unique ID.
+                An ID selector begins with a hash (#).
+            </p>
+        </section>
 
-    <p>
-        This paragraph is styled using the
-        Element Selector.
-    </p>
+        <section class="demo-section">
+            <h2>4. Universal Selector</h2>
+            <div class="example-box">
+                The universal selector (*) applies its styles
+                to every element on the page.
+            </div>
+        </section>
 
-    <hr>
+        <section class="demo-section">
+            <h2>5. Group Selector</h2>
+            <h3>Grouped Heading</h3>
+            <h4>Another Grouped Heading</h4>
+            <p class="group-text">
+                Multiple selectors can share the same CSS rule.
+            </p>
+        </section>
 
-    <!-- Class Selector -->
+        <section class="demo-section">
+            <h2>6. Descendant Selector</h2>
+            <div class="parent-box">
+                <p>
+                    This paragraph is inside the parent container.
+                </p>
+                <div>
+                    <p>
+                        This paragraph is nested deeper inside the container.
+                    </p>
+                </div>
+            </div>
+            <p>
+                This paragraph is outside the parent container.
+            </p>
+        </section>
 
-    <h2>2. Class Selector</h2>
+        <section class="demo-section">
+            <h2>7. Child Selector</h2>
+            <div class="child-box">
+                <p>
+                    This is a direct child paragraph.
+                </p>
+                <div>
+                    <p>
+                        This paragraph is nested and is not a direct child.
+                    </p>
+                </div>
+            </div>
+        </section>
 
-    <p class="highlight">
-        This paragraph is styled using the
-        Class Selector.
-    </p>
+        <section class="demo-section">
+            <h2>8. Attribute Selector</h2>
+            <p>
+                Attribute selectors target elements based on their attributes.
+            </p>
 
-    <hr>
+            <a href="https://www.google.com" target="_blank"
+               rel="noopener noreferrer">
+                Open Google
+            </a>
 
-    <!-- ID Selector -->
+            <br>
 
-    <h2>3. ID Selector</h2>
+            <input type="text" placeholder="Enter your name">
+        </section>
 
-    <p id="special">
-        This paragraph is styled using
-        the ID Selector.
-    </p>
+        <section class="demo-section">
+            <h2>9. Pseudo-class Selector</h2>
+            <p>
+                Hover over the button to see the hover effect.
+            </p>
 
-    <hr>
+            <button type="button">Hover Over Me</button>
 
-    <!-- Universal Selector -->
+            <p>
+                Click or use the Tab key to focus the input below.
+            </p>
 
-    <h2>4. Universal Selector</h2>
+            <input type="email" placeholder="Enter your email">
+        </section>
 
-    <div>
+    </main>
 
-        Every HTML element on this page
-        is affected by the Universal Selector.
-
-    </div>
-
-    <hr>
-
-    <!-- Group Selector -->
-
-    <h2>5. Group Selector</h2>
-
-    <h3>Grouped Heading</h3>
-
-    <span>
-        This text is styled together using
-        the Group Selector.
-    </span>
+    <footer>
+        <p>CSS Selectors Practice | HTML & CSS Fundamentals</p>
+    </footer>
 
 </body>
-
 </html>
+'@ | Set-Content .\01-selectors\index.html -Encoding utf8
