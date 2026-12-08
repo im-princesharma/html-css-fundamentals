@@ -1,66 +1,68 @@
+
 <!DOCTYPE html>
-<html>
-  
+<html lang="en">
+
 <head>
-<title>Prince Sharma | Beginner HTML Project</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prince Sharma | HTML & CSS Learning Project</title>
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body> 
+<body>
 
-<h1>Welcome to My First Webpage</h1>
-<img src="images/web-dev.png" 
-alt="Learning Web Development" 
-width="350">
+\<header>
+    <h1>Welcome to My First Webpage</h1>
 
-<p>Hello! My name is <b>Prince Sharma</b>.</p>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
 
-<p>
-I am currently pursuing <b>Bachelor of Computer Applications (BCA)</b> with
-a specialization in <b>Artificial Intelligence and Machine Learning</b>
-at <b>Galgotias University</b>.
-</p>
 
-<p>
-I am currently in my <b>2nd semester</b> and actively learning
-programming, web development, and database concepts.
-</p>
+<main>
 
-<p>
-This website is a <b>beginner HTML project</b> created to understand
-basic web development concepts such as webpage structure,
-navigation between pages, and writing semantic content using HTML.
-</p>
+    <!-- Hero Section -->
+    <section class="hero">
 
-<h2>Project Information</h2>
+        <div class="hero-content">
 
-<p>
-This project currently uses only <b>HTML</b>.
-CSS and JavaScript will be added in future projects as I continue learning
-front-end development.
-</p>
+            <p class="intro-label">HELLO, I'M</p>
 
-<h2>Learning Journey</h2>
+            <h1>Prince Sharma</h1>
 
-<ul>
-<li>Learning programming fundamentals</li>
-<li>Building beginner GitHub projects</li>
-<li>Understanding web development basics</li>
-<li>Improving problem-solving skills</li>
-</ul>
+            <h2>BCA Student | AI & ML Enthusiast</h2>
 
-<h2>Explore This Website</h2>
+            <p>
+                I am learning programming and web development
+                through practical projects. I enjoy exploring
+                technology and improving my problem-solving skills.
+            </p>
 
-<ul>
-<li><a href="about.html">About Me</a></li>
-<li><a href="contact.html">Contact Page</a></li>
-</ul>
+            <a href="about.html" class="hero-button">
+                More About Me
+            </a>
 
-<hr>
+        </div>
 
-<p>
-More advanced projects with <b>CSS, JavaScript, and full web development</b>
-will be added to my GitHub repository in the future as I continue learning.
-</p>
+        <div class="hero-image">
+            <img src="images/web-dev.png"
+                 alt="Web development illustration">
+        </div>
+
+    </section>
+
+</main>
+
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Prince Sharma. Created while learning HTML and CSS.</p>
+    </footer>
 
 </body>
 </html>
