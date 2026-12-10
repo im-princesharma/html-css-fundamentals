@@ -6,126 +6,153 @@
 }
 
 body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0b1730, #244d86);
+    color: #17243b;
     min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 25px;
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #1e3a8a, #6366f1);
-    color: #1e293b;
 }
 
-.login-wrapper {
-    width: 100%;
-    max-width: 430px;
+.page {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 25px;
 }
 
 .login-card {
-    padding: 38px;
-    background: white;
-    border-radius: 16px;
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    width: min(100%, 430px);
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 24px 65px rgba(0, 0, 0, 0.22);
 }
 
-.login-icon {
-    font-size: 45px;
-    text-align: center;
-    margin-bottom: 12px;
+.brand {
+    color: #142b50;
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-decoration: none;
 }
 
-.login-card h1 {
-    text-align: center;
-    font-size: 30px;
-    margin-bottom: 5px;
+.brand span {
+    color: #3769bd;
+}
+
+.tag {
+    color: #3769bd;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-top: 32px;
+}
+
+h1 {
+    font-size: 1.8rem;
+    line-height: 1.25;
+    margin: 8px 0;
 }
 
 .subtitle {
-    text-align: center;
-    color: #64748b;
+    color: #718096;
     margin-bottom: 28px;
 }
 
-form > label {
+form > label,
+.password-heading label {
     display: block;
-    margin-bottom: 7px;
-    font-weight: bold;
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 8px;
 }
 
-form > input {
+input[type="email"],
+input[type="password"] {
     width: 100%;
-    padding: 13px;
+    padding: 14px;
+    border: 1px solid #d5deeb;
+    border-radius: 9px;
+    font-size: 1rem;
     margin-bottom: 20px;
-    border: 1px solid #cbd5e1;
-    border-radius: 7px;
-    font-size: 15px;
+    outline: none;
 }
 
-form > input:focus {
-    outline: 2px solid #93c5fd;
-    border-color: #2563eb;
+input:focus {
+    border-color: #3769bd;
+    box-shadow: 0 0 0 3px rgba(55, 105, 189, 0.12);
 }
 
-.form-options {
+.password-heading {
     display: flex;
     justify-content: space-between;
-    align-items: center;
     gap: 10px;
-    margin-bottom: 23px;
-    font-size: 14px;
+}
+
+.password-heading a,
+.signup a {
+    color: #3769bd;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
 }
 
 .remember {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 9px;
+    margin: 0 0 22px;
+    font-size: 0.9rem;
 }
 
-.form-options a,
-.signup a {
-    color: #2563eb;
-    text-decoration: none;
-    font-weight: bold;
+.remember input {
+    accent-color: #3769bd;
 }
 
 button {
     width: 100%;
-    padding: 13px;
-    border: none;
-    border-radius: 7px;
-    background: #2563eb;
+    border: 0;
+    border-radius: 9px;
+    padding: 15px;
+    background: #173763;
     color: white;
-    font-size: 16px;
-    font-weight: bold;
+    font-size: 1rem;
+    font-weight: 700;
     cursor: pointer;
-    transition: background 0.3s, transform 0.3s;
+    transition: background 0.2s, transform 0.2s;
 }
 
 button:hover {
-    background: #1d4ed8;
+    background: #3769bd;
     transform: translateY(-2px);
 }
 
 .signup {
-    margin-top: 23px;
     text-align: center;
-    font-size: 14px;
+    margin: 23px 0;
+    color: #718096;
+    font-size: 0.9rem;
 }
 
-.note {
-    margin-top: 22px;
-    color: #64748b;
-    font-size: 12px;
+.back {
+    display: block;
     text-align: center;
+    color: #3769bd;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.disclaimer {
+    border-top: 1px solid #e7edf5;
+    margin-top: 24px;
+    padding-top: 16px;
+    text-align: center;
+    color: #8491a4;
+    font-size: 0.75rem;
     line-height: 1.5;
 }
 
 @media (max-width: 480px) {
     .login-card {
-        padding: 27px 20px;
-    }
-
-    .login-card h1 {
-        font-size: 26px;
+        padding: 28px 22px;
     }
 }
