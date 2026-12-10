@@ -1,138 +1,149 @@
+
 /*
 ==================================================
 Title   : CSS Flexbox
-
-Purpose :
-Demonstrate Flexbox layout and container
-properties.
-
-Working :
-1. Create a Flex Container.
-2. Arrange items horizontally.
-3. Apply Justify Content.
-4. Apply Align Items.
-5. Add spacing using Gap.
-6. Create responsive cards.
-
-Learning Outcome :
-• Learn Flexbox.
-• Understand responsive layouts.
-• Create modern webpage sections.
-
-Author      : Prince Sharma
-Repository  : html-css-fundamentals
-Module      : 05-flexbox
+Purpose : Demonstrate Flexbox layout properties.
+Author  : Prince Sharma
+Repository : html-css-fundamentals
+Module  : 05-flexbox
 ==================================================
 */
 
-/* Universal Selector */
-
-*{
-
-    margin:0;
-
-    padding:0;
-
-    box-sizing:border-box;
-
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-/* Body */
-
-body{
-
-    font-family:Arial, Helvetica, sans-serif;
-
-    background:#f4f4f4;
-
-    padding:40px;
-
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+    padding: 30px 20px;
 }
 
-/* Heading */
-
-h1{
-
-    text-align:center;
-
-    margin-bottom:20px;
-
-    color:#2c3e50;
-
+.page-header {
+    text-align: center;
+    background-color: #1e293b;
+    color: white;
+    padding: 35px 20px;
+    margin-bottom: 35px;
+    border-radius: 12px;
 }
 
-.intro{
-
-    text-align:center;
-
-    margin-bottom:30px;
-
-    color:#555;
-
+.page-header h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
 }
 
-/* Flex Container */
-
-.container{
-
-    display:flex;
-
-    justify-content:space-around;
-
-    align-items:center;
-
-    gap:20px;
-
-    flex-wrap:wrap;
-
+.page-header p {
+    line-height: 1.6;
 }
 
-/* Flex Item */
-
-.card{
-
-    width:250px;
-
-    background:white;
-
-    padding:20px;
-
-    border-radius:10px;
-
-    box-shadow:0 5px 10px rgba(0,0,0,.15);
-
-    text-align:center;
-
-    transition:0.3s;
-
+.container {
+    max-width: 900px;
+    margin: 0 auto;
 }
 
-/* Hover Effect */
-
-.card:hover{
-
-    transform:translateY(-8px);
-
-    box-shadow:0 10px 20px rgba(0,0,0,.25);
-
+.card {
+    background-color: white;
+    padding: 25px;
+    margin: 25px auto;
+    border-left: 5px solid #3498db;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
-.card h2{
-
-    color:#3498db;
-
-    margin-bottom:10px;
-
+.card h2 {
+    color: #2563eb;
+    margin-bottom: 12px;
 }
 
-.card p{
-
-    color:#555;
-
+.card h3 {
+    margin: 18px 0 10px;
+    font-size: 16px;
 }
 
-hr{
+.card p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
 
-    margin:25px 0;
+.flex-container {
+    display: flex;
+    background-color: #dbeafe;
+    border: 2px dashed #60a5fa;
+    padding: 15px;
+    min-height: 90px;
+    border-radius: 8px;
+}
 
+.item {
+    background-color: #2563eb;
+    color: white;
+    padding: 15px 22px;
+    margin: 4px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.column {
+    flex-direction: column;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.align-center {
+    align-items: center;
+    height: 150px;
+}
+
+.tall {
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+.gap-example {
+    gap: 20px;
+}
+
+.gap-example .item {
+    margin: 0;
+}
+
+.wrap {
+    flex-wrap: wrap;
+}
+
+.grow {
+    flex-grow: 1;
+}
+
+footer {
+    text-align: center;
+    background-color: #1e293b;
+    color: white;
+    padding: 20px;
+    margin-top: 35px;
+    border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .page-header h1 {
+        font-size: 28px;
+    }
+
+    .card {
+        padding: 18px;
+    }
 }
