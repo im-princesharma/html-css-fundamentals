@@ -1,159 +1,216 @@
-/*
-==================================================
-Title   : CSS Cards
 
-Purpose :
-Create reusable responsive card components.
+/* ==================================================
+   CSS Cards
+   Module 09 - HTML & CSS Fundamentals
+   ================================================== */
 
-Working :
-1. Create Card Layout.
-2. Style Images.
-3. Apply Shadows.
-4. Apply Border Radius.
-5. Apply Hover Animation.
-6. Style Buttons.
-
-Learning Outcome :
-• Learn Card Components.
-• Practice Flexbox.
-• Build modern webpage layouts.
-
-Author      : Prince Sharma
-Repository  : html-css-fundamentals
-Module      : 09-cards
-==================================================
-*/
-
-*{
-
-margin:0;
-
-padding:0;
-
-box-sizing:border-box;
-
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-
-font-family:Arial, Helvetica, sans-serif;
-
-background:#f4f4f4;
-
-padding:40px;
-
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
 }
 
-h1{
+/* Header */
 
-text-align:center;
-
-margin-bottom:20px;
-
-color:#2c3e50;
-
+.page-header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
 }
 
-.intro{
-
-text-align:center;
-
-margin-bottom:40px;
-
-color:#555;
-
+.page-header h1 {
+    font-size: 2.3rem;
+    margin-bottom: 10px;
 }
 
-/* Card Container */
+/* Main Container */
 
-.card-container{
-
-display:flex;
-
-justify-content:center;
-
-gap:30px;
-
-flex-wrap:wrap;
-
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
 }
 
-/* Card */
-
-.card{
-
-width:300px;
-
-background:white;
-
-border-radius:12px;
-
-overflow:hidden;
-
-box-shadow:0 5px 15px rgba(0,0,0,.15);
-
-transition:.3s;
-
+.section {
+    margin-bottom: 50px;
 }
 
-/* Hover */
-
-.card:hover{
-
-transform:translateY(-10px);
-
-box-shadow:0 15px 30px rgba(0,0,0,.25);
-
+.section h2 {
+    color: #1d4ed8;
+    margin-bottom: 22px;
+    font-size: 1.8rem;
 }
 
-.card img{
+/* Card Grid */
 
-width:100%;
-
-display:block;
-
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
 }
 
-.card h2{
+/* Common Card Style */
 
-margin:20px;
-
-color:#2c3e50;
-
+.card {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
-.card p{
-
-margin:0 20px 20px;
-
-line-height:1.6;
-
-color:#555;
-
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
 }
 
-.card button{
+/* Profile Cards */
 
-margin:0 20px 20px;
-
-padding:12px 20px;
-
-border:none;
-
-background:#3498db;
-
-color:white;
-
-border-radius:6px;
-
-cursor:pointer;
-
-transition:.3s;
-
+.profile-card {
+    text-align: center;
 }
 
-.card button:hover{
-
-background:#2980b9;
-
+.profile-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background-color: #2563eb;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
 }
+
+.profile-icon.second {
+    background-color: #0f766e;
+}
+
+.profile-icon.third {
+    background-color: #7c3aed;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+    color: #0f172a;
+}
+
+.role {
+    color: #2563eb;
+    font-weight: bold;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+}
+
+.profile-card > p:not(.role) {
+    color: #64748b;
+    margin-bottom: 18px;
+}
+
+/* Buttons */
+
+.card-button {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.card-button:hover {
+    background-color: #1e40af;
+}
+
+/* Project Cards */
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.project-card p {
+    color: #64748b;
+    margin-bottom: 10px;
+}
+
+.project-tag {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Concept Card */
+
+.concept-card {
+    background-color: white;
+    border-left: 5px solid #2563eb;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.concept-card h3 {
+    margin-bottom: 15px;
+}
+
+.concept-card ul {
+    padding-left: 22px;
+}
+
+.concept-card li {
+    margin-bottom: 8px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 850px) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
+

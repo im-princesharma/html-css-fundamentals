@@ -1,115 +1,131 @@
-<!--
-==================================================
-Title   : CSS Cards
-
-Purpose :
-Demonstrate how to create modern card
-components using HTML and CSS.
-
-Working :
-1. Create Card Container.
-2. Add Image Placeholder.
-3. Add Card Title.
-4. Add Description.
-5. Add Button.
-6. Apply Hover Effect.
-7. Display Multiple Cards.
-
-Learning Outcome :
-• Learn Card Layout Design.
-• Practice Flexbox.
-• Build reusable UI Components.
-• Create attractive webpages.
-
-Author      : Prince Sharma
-Repository  : html-css-fundamentals
-Module      : 09-cards
-==================================================
--->
 
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
-
-<title>CSS Cards</title>
-
-<link rel="stylesheet" href="style.css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Cards | Learning Module</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<h1>CSS Cards</h1>
+    <!--
+    ==================================================
+    Title           : CSS Cards
+    Purpose         : Demonstrate reusable card layouts.
 
-<p class="intro">
+    Working:
+    1. Create profile cards.
+    2. Create project cards.
+    3. Apply card shadows and borders.
+    4. Add hover effects and transitions.
+    5. Create a responsive card grid.
 
-Cards are reusable UI components commonly
-used in websites and web applications.
+    Learning Outcome:
+    Understand how to design reusable card components.
 
-</p>
+    Author          : Prince Sharma
+    Repository      : html-css-fundamentals
+    Module          : 09-cards
+    ==================================================
+    -->
 
-<div class="card-container">
+    <header class="page-header">
+        <h1>CSS Cards</h1>
+        <p>Learn to create modern and reusable card layouts.</p>
+    </header>
 
-<div class="card">
+    <main class="container">
 
-<img src="https://via.placeholder.com/300x180"
-alt="HTML">
+        <section class="section">
+            <h2>1. Profile Cards</h2>
 
-<h2>HTML</h2>
+            <div class="card-grid">
 
-<p>
+                <article class="card profile-card">
+                    <div class="profile-icon">PS</div>
+                    <h3>Prince Sharma</h3>
+                    <p class="role">BCA Student | AI & ML Enthusiast</p>
+                    <p>Learning programming, web development and AI technologies.</p>
+                    <a href="https://github.com/im-princesharma"
+                       target="_blank" rel="noopener noreferrer"
+                       class="card-button">View GitHub</a>
+                </article>
 
-HTML provides the structure of every webpage.
+                <article class="card profile-card">
+                    <div class="profile-icon second">WD</div>
+                    <h3>Web Developer</h3>
+                    <p class="role">Frontend Learner</p>
+                    <p>Practising HTML and CSS to build clean web interfaces.</p>
+                    <a href="#projects" class="card-button">Explore Projects</a>
+                </article>
 
-</p>
+                <article class="card profile-card">
+                    <div class="profile-icon third">AI</div>
+                    <h3>AI Learner</h3>
+                    <p class="role">Artificial Intelligence</p>
+                    <p>Exploring programming, data analysis and machine learning.</p>
+                    <a href="#projects" class="card-button">View Examples</a>
+                </article>
 
-<button>Read More</button>
+            </div>
+        </section>
 
-</div>
+        <section class="section" id="projects">
+            <h2>2. Project Cards</h2>
 
-<div class="card">
+            <div class="card-grid">
 
-<img src="https://via.placeholder.com/300x180"
-alt="CSS">
+                <article class="card project-card">
+                    <span class="project-tag">C++</span>
+                    <h3>OOP Using C++</h3>
+                    <p>A collection of practical programs covering object-oriented programming concepts.</p>
+                    <a href="https://github.com/im-princesharma/oops-using-cpp"
+                       target="_blank" rel="noopener noreferrer"
+                       class="card-button">View Project</a>
+                </article>
 
-<h2>CSS</h2>
+                <article class="card project-card">
+                    <span class="project-tag">HTML & CSS</span>
+                    <h3>HTML CSS Fundamentals</h3>
+                    <p>A practical collection of HTML and CSS modules with examples and documentation.</p>
+                    <a href="https://github.com/im-princesharma/html-css-fundamentals"
+                       target="_blank" rel="noopener noreferrer"
+                       class="card-button">View Project</a>
+                </article>
 
-<p>
+                <article class="card project-card">
+                    <span class="project-tag">Learning</span>
+                    <h3>Future Projects</h3>
+                    <p>More programming and web development projects will be added as skills improve.</p>
+                    <a href="#contact" class="card-button">Learn More</a>
+                </article>
 
-CSS styles and beautifies webpages.
+            </div>
+        </section>
 
-</p>
+        <section class="section" id="contact">
+            <h2>3. Card Design Concepts</h2>
 
-<button>Read More</button>
+            <div class="concept-card">
+                <h3>What makes a good card?</h3>
+                <ul>
+                    <li>Clear heading and content.</li>
+                    <li>Consistent padding and spacing.</li>
+                    <li>Border radius and subtle shadow.</li>
+                    <li>Readable typography.</li>
+                    <li>Responsive layout.</li>
+                    <li>Useful hover interactions.</li>
+                </ul>
+            </div>
+        </section>
 
-</div>
+    </main>
 
-<div class="card">
-
-<img src="https://via.placeholder.com/300x180"
-alt="JavaScript">
-
-<h2>JavaScript</h2>
-
-<p>
-
-JavaScript makes webpages interactive.
-
-</p>
-
-<button>Read More</button>
-
-</div>
-
-</div>
+    <footer>
+        <p>CSS Cards | HTML & CSS Fundamentals</p>
+    </footer>
 
 </body>
-
 </html>
+
