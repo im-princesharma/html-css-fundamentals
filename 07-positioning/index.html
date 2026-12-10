@@ -1,133 +1,99 @@
-<!--
-==================================================  
-Title   : CSS Positioning 
-
-Purpose : 
-Demonstrate different CSS positioning methods.   
- 
-Working :
-1. Create multiple positioned boxes. 
-2. Apply Static Position.   
-3. Apply Relative Position.    
-4. Apply Absolute Position. 
-5. Apply Fixed Position.   
-6. Apply Sticky Position.
-7. Observe the difference between each position.
- 
-Learning Outcome :
-• Understand CSS Position property.
-• Learn Static, Relative, Absolute,  
-  Fixed and Sticky positioning. 
-• Build professional webpage layouts. 
-
-Author      : Prince Sharma
-Repository  : html-css-fundamentals 
-Module      : 07-positioning
-==================================================
--->
 
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>CSS Positioning</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning | Learning Module</title>
     <link rel="stylesheet" href="style.css">
-
 </head>
-
 <body>
 
-<h1>CSS Positioning</h1>
+    <!--
+    ==================================================
+    Title           : CSS Positioning
+    Purpose         : Demonstrate CSS positioning methods.
 
-<p class="intro">
+    Working:
+    1. Demonstrate static positioning.
+    2. Demonstrate relative positioning.
+    3. Demonstrate absolute positioning.
+    4. Demonstrate fixed positioning.
+    5. Demonstrate sticky positioning.
+    6. Demonstrate z-index.
 
-CSS Position determines how an element is
-placed within a webpage.
+    Learning Outcome:
+    Understand how CSS controls element placement
+    and stacking order.
 
-</p>
+    Author          : Prince Sharma
+    Repository      : html-css-fundamentals
+    Module          : 07-positioning
+    ==================================================
+    -->
 
-<hr>
+    <header class="page-header">
+        <h1>CSS Positioning</h1>
+        <p>Learn how to control the placement of HTML elements.</p>
+    </header>
 
-<h2>Static Position</h2>
+    <main class="container">
 
-<div class="box static">
+        <section class="demo-card">
+            <h2>1. Static Position</h2>
+            <p>Static is the default position of every HTML element.</p>
+            <div class="static-box">Static Element</div>
+        </section>
 
-Static Position
+        <section class="demo-card">
+            <h2>2. Relative Position</h2>
+            <p>The element moves relative to its original position.</p>
+            <div class="relative-box">Relative Element</div>
+        </section>
 
-</div>
+        <section class="demo-card">
+            <h2>3. Absolute Position</h2>
+            <p>The element is positioned relative to its nearest positioned parent.</p>
+            <div class="parent-box">
+                Parent Container
+                <div class="absolute-box">Absolute Element</div>
+            </div>
+        </section>
 
-<hr>
+        <section class="demo-card">
+            <h2>4. Fixed Position</h2>
+            <p>This button stays in the same place on the screen while scrolling.</p>
+            <p>Look at the bottom-right corner of the page.</p>
+        </section>
 
-<h2>Relative Position</h2>
+        <section class="demo-card">
+            <h2>5. Sticky Position</h2>
+            <p>Scroll the page to see the sticky heading stay near the top.</p>
+            <div class="sticky-box">Sticky Element</div>
+            <div class="scroll-content">
+                <p>Scroll down to observe the sticky element.</p>
+                <p>CSS positioning helps control where elements appear.</p>
+                <p>It is useful for headers, menus, labels and overlays.</p>
+            </div>
+        </section>
 
-<div class="box relative">
+        <section class="demo-card">
+            <h2>6. Z-Index</h2>
+            <p>Z-index controls which positioned element appears in front.</p>
+            <div class="z-index-area">
+                <div class="layer layer-one">Layer 1</div>
+                <div class="layer layer-two">Layer 2</div>
+                <div class="layer layer-three">Layer 3</div>
+            </div>
+        </section>
 
-Relative Position
+    </main>
 
-</div>
+    <footer>
+        <p>CSS Positioning | HTML & CSS Fundamentals</p>
+    </footer>
 
-<hr>
-
-<h2>Absolute Position</h2>
-
-<div class="parent"> 
-
-<div class="box absolute">
-
-Absolute Position
-
-</div>
-
-</div> 
-
-<hr>
- 
-<h2>Sticky Position</h2>
-
-<div class="sticky">
-
-Sticky Navigation Bar
-
-</div>
-
-<div class="content">
-
-<p>Scroll down to observe the sticky element.</p>
-
-<p>Lorem ipsum dolor sit amet.</p>
-
-<p>Lorem ipsum dolor sit amet.</p>
-
-<p>Lorem ipsum dolor sit amet.</p>
- 
-<p>Lorem ipsum dolor sit amet.</p> 
-
-<p>Lorem ipsum dolor sit amet.</p>
-
-<p>Lorem ipsum dolor sit amet.</p>
-
-<p>Lorem ipsum dolor sit amet.</p>
- 
-<p>Lorem ipsum dolor sit amet.</p>
-
-<p>Lorem ipsum dolor sit amet.</p>
-
-</div>
-
-<div class="fixed">
-
-Top
-
-</div>
+    <div class="fixed-box">Fixed Position</div>
 
 </body>
-
 </html>
