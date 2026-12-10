@@ -1,14 +1,11 @@
+
 /*
 ==================================================
-Title       : CSS Box Model
-Purpose     : Demonstrate the CSS Box Model.
-Working     : Width, Height, Padding, Border,
-              Margin, Border Radius and Box Shadow.
-Learning Outcome:
-              Understand spacing and reusable layouts.
-Author      : Prince Sharma
-Repository  : html-css-fundamentals
-Module      : 03-box-model
+Title   : CSS Box Model
+Purpose : Demonstrate CSS Box Model properties.
+Author  : Prince Sharma
+Repository : html-css-fundamentals
+Module  : 03-box-model
 ==================================================
 */
 
@@ -20,68 +17,136 @@ Module      : 03-box-model
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: #f5f5f5;
-    padding: 40px 20px;
+    background-color: #f1f5f9;
     color: #333;
+    padding: 30px 20px;
+}
+
+.page-header {
+    text-align: center;
+    background-color: #1e293b;
+    color: white;
+    padding: 35px 20px;
+    margin-bottom: 35px;
+    border-radius: 12px;
+}
+
+.page-header h1 {
+    margin-bottom: 12px;
+}
+
+.page-header p {
+    line-height: 1.6;
 }
 
 .container {
     max-width: 900px;
-    margin: auto;
+    margin: 0 auto;
 }
 
-h1 {
+.diagram-section {
+    background-color: white;
+    padding: 25px;
+    margin: 30px auto;
     text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.diagram-section h2 {
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+.diagram-section p {
+    line-height: 1.7;
     margin-bottom: 20px;
-    color: #2c3e50;
 }
 
-.description {
-    text-align: center;
-    margin-bottom: 40px;
-    color: #555;
-    line-height: 1.6;
+.diagram-image {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+.diagram-section .diagram-caption {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 0;
 }
 
 .box {
     width: 100%;
-    max-width: 500px;
-    min-height: 200px;
-    background: white;
+    max-width: 600px;
+    min-height: 160px;
+    background-color: white;
     margin: 30px auto;
     padding: 25px;
     border: 4px solid #3498db;
     border-radius: 12px;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
 }
 
 .box h2 {
+    color: #2563eb;
     margin-bottom: 15px;
-    color: #2980b9;
 }
 
 .box p {
     line-height: 1.8;
-    color: #444;
+    color: #475569;
 }
 
 .explanation {
-    background: white;
+    background-color: white;
+    margin: 35px auto;
     padding: 25px;
-    margin: 30px auto;
-    border-radius: 10px;
+    border: 2px solid #cbd5e1;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.explanation h2 {
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+.explanation ul {
+    padding-left: 25px;
 }
 
 .explanation li {
     line-height: 2;
 }
 
-@media (max-width: 480px) {
+footer {
+    text-align: center;
+    background-color: #1e293b;
+    color: white;
+    padding: 20px;
+    margin-top: 35px;
+    border-radius: 10px;
+}
+
+@media (max-width: 600px) {
     body {
-        padding: 20px 12px;
+        padding: 15px 10px;
+    }
+
+    .page-header {
+        padding: 25px 15px;
     }
 
     .box {
+        padding: 18px;
+        margin: 20px auto;
+    }
+
+    .explanation,
+    .diagram-section {
         padding: 18px;
     }
 }

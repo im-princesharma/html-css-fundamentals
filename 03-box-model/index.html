@@ -1,4 +1,5 @@
-/*
+
+<!--
 ==================================================
 Title   : CSS Box Model
 
@@ -16,101 +17,121 @@ Working :
 8. Display styled card components.
 
 Learning Outcome :
-• Understand the CSS Box Model.
-• Learn spacing techniques.
-• Build reusable card layouts.
-• Improve webpage appearance.
+- Understand the CSS Box Model.
+- Learn spacing techniques.
+- Build reusable card layouts.
+- Improve webpage appearance.
 
 Author      : Prince Sharma
 Repository  : html-css-fundamentals
 Module      : 03-box-model
 ==================================================
-*/
+-->
 
-/*
-==================================================
-Title       : CSS Box Model
-Purpose     : Demonstrate the CSS Box Model.
-Working     : Width, Height, Padding, Border,
-              Margin, Border Radius and Box Shadow.
-Learning Outcome:
-              Understand spacing and reusable layouts.
-Author      : Prince Sharma
-Repository  : html-css-fundamentals
-Module      : 03-box-model
-==================================================
-*/
+<!DOCTYPE html>
+<html lang="en">
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: #f5f5f5;
-    padding: 40px 20px;
-    color: #333;
-}
+<body>
 
-.container {
-    max-width: 900px;
-    margin: auto;
-}
+    <header class="page-header">
+        <h1>CSS Box Model</h1>
+        <p>Understanding Content, Padding, Border and Margin</p>
+    </header>
 
-h1 {
-    text-align: center;
-    margin-bottom: 20px;
-    color: #2c3e50;
-}
+    <main class="container">
 
-.description {
-    text-align: center;
-    margin-bottom: 40px;
-    color: #555;
-    line-height: 1.6;
-}
+      <section class="diagram-section">
+    <h2>Visual Representation of the CSS Box Model</h2>
 
-.box {
-    width: 100%;
-    max-width: 500px;
-    min-height: 200px;
-    background: white;
-    margin: 30px auto;
-    padding: 25px;
-    border: 4px solid #3498db;
-    border-radius: 12px;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
-}
+    <p>
+        The CSS Box Model consists of Content, Padding, Border and Margin.
+        The diagram below explains how these properties surround an element.
+    </p>
 
-.box h2 {
-    margin-bottom: 15px;
-    color: #2980b9;
-}
+    <img
+        src="images/box-model-diagram.webp"
+        alt="CSS Box Model diagram showing content, padding, border and margin"
+        class="diagram-image"
+    >
 
-.box p {
-    line-height: 1.8;
-    color: #444;
-}
+    <p class="diagram-caption">
+        CSS Box Model: Content, Padding, Border and Margin
+    </p>
+</section>
+ 
+        <section class="box">
+            <h2>1. Content</h2>
+            <p>
+                Content is the actual text, image or other information
+                displayed inside an HTML element.
+            </p>
+        </section>
 
-.explanation {
-    background: white;
-    padding: 25px;
-    margin: 30px auto;
-    border-radius: 10px;
-}
+        <section class="box">
+            <h2>2. Padding</h2>
+            <p>
+                Padding is the space between the content and the border.
+                It creates inner spacing inside an element.
+            </p>
+        </section>
 
-.explanation li {
-    line-height: 2;
-}
+        <section class="box">
+            <h2>3. Border</h2>
+            <p>
+                Border is the line surrounding the content and padding.
+                It defines the boundary of an element.
+            </p>
+        </section>
 
-@media (max-width: 480px) {
-    body {
-        padding: 20px 12px;
-    }
+        <section class="box">
+            <h2>4. Margin</h2>
+            <p>
+                Margin is the space outside the border.
+                It creates distance between different elements.
+            </p>
+        </section>
 
-    .box {
-        padding: 18px;
-    }
-}
+        <section class="box">
+            <h2>5. Width and Height</h2>
+            <p>
+                Width controls the horizontal size, while height
+                controls the vertical size of an element.
+            </p>
+        </section>
+
+        <section class="box">
+            <h2>6. Box Sizing</h2>
+            <p>
+                The box-sizing property controls how the total width
+                and height of an element are calculated.
+            </p>
+        </section>
+
+        <section class="explanation">
+            <h2>Box Model Properties</h2>
+
+            <ul>
+                <li>Content – Actual information inside an element.</li>
+                <li>Padding – Space inside the border.</li>
+                <li>Border – Boundary around the element.</li>
+                <li>Margin – Space outside the border.</li>
+                <li>Box Shadow – Adds a shadow effect.</li>
+                <li>Border Radius – Makes corners rounded.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CSS Box Model Practice | Prince Sharma</p>
+    </footer>
+
+</body>
+</html>
