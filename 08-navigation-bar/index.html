@@ -1,94 +1,91 @@
-<!--
-==================================================
-Title   : CSS Navigation Bar
-
-Purpose :
-Demonstrate how to create a responsive
-horizontal navigation bar using HTML and CSS.
-
-Working :
-1. Create a navigation container.
-2. Add website logo.
-3. Create navigation links.
-4. Arrange items using Flexbox.
-5. Apply hover effects.
-6. Style navigation bar.
-7. Display a modern website header.
-
-Learning Outcome :
-• Learn Navigation Bar Design.
-• Practice Flexbox Layout.
-• Create professional website headers.
-• Improve webpage navigation.
-
-Author      : Prince Sharma
-Repository  : html-css-fundamentals
-Module      : 08-navigation-bar
-==================================================
--->
 
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CSS Navigation Bar</title>
-
     <link rel="stylesheet" href="style.css">
-
 </head>
-
 <body>
 
-<nav>
+    <!--
+    ==================================================
+    Title           : CSS Navigation Bar
+    Purpose         : Demonstrate navigation bar design.
 
-    <div class="logo">
+    Working:
+    1. Create a navigation bar using HTML.
+    2. Arrange navigation links using Flexbox.
+    3. Apply hover and active link effects.
+    4. Create a responsive navigation layout.
 
-        HTML & CSS
+    Learning Outcome:
+    Understand how to design and style navigation bars.
 
-    </div>
+    Author          : Prince Sharma
+    Repository      : html-css-fundamentals
+    Module          : 08-navigation-bar
+    ==================================================
+    -->
 
-    <ul>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="#" class="logo">MyWebsite</a>
 
-        <li><a href="#">Home</a></li>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-        <li><a href="#">About</a></li>
+    <main>
 
-        <li><a href="#">Services</a></li>
+        <section id="home" class="hero">
+            <h1>Welcome to My Website</h1>
+            <p>A practical demonstration of CSS Navigation Bar.</p>
+            <a href="#about" class="hero-button">Explore More</a>
+        </section>
 
-        <li><a href="#">Projects</a></li>
+        <section id="about" class="content-section">
+            <h2>About</h2>
+            <p>
+                Navigation bars help visitors move between different
+                sections or pages of a website.
+            </p>
+        </section>
 
-        <li><a href="#">Contact</a></li>
+        <section id="services" class="content-section alternate">
+            <h2>Services</h2>
+            <p>
+                This section demonstrates how navigation links
+                can connect to different page sections.
+            </p>
+        </section>
 
-    </ul>
+        <section id="projects" class="content-section">
+            <h2>Projects</h2>
+            <p>
+                Projects can be displayed in separate sections
+                or on individual webpages.
+            </p>
+        </section>
 
-</nav>
+        <section id="contact" class="content-section alternate">
+            <h2>Contact</h2>
+            <p>Email: example@email.com</p>
+        </section>
 
-<section class="hero">
+    </main>
 
-    <h1>Responsive Navigation Bar</h1>
-
-    <p>
-
-        This webpage demonstrates how to build
-        a modern navigation bar using HTML and CSS.
-
-    </p>
-
-    <button>
-
-        Learn More
-
-    </button>
-
-</section>
+    <footer>
+        <p>CSS Navigation Bar | HTML & CSS Fundamentals</p>
+    </footer>
 
 </body>
-
 </html>
+
