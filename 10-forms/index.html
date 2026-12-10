@@ -1,115 +1,177 @@
-<!--
-==================================================
-Title   : CSS Forms
-
-Purpose :
-Demonstrate how to create and style HTML forms
-using CSS.
-
-Working :
-1. Create a form container.
-2. Add input fields.
-3. Add labels.
-4. Add textarea.
-5. Add dropdown menu.
-6. Add submit button.
-7. Apply CSS styling.
-
-Learning Outcome :
-• Learn HTML Forms.
-• Style form controls using CSS.
-• Build attractive contact forms.
-• Understand user input elements.
-
-Author      : Prince Sharma
-Repository  : html-css-fundamentals
-Module      : 10-forms
-==================================================
--->
 
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
-
-<title>CSS Forms</title>
-
-<link rel="stylesheet" href="style.css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Forms | Learning Module</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<h1>CSS Forms</h1>
+    <!--
+    ==================================================
+    Title           : CSS Forms
+    Purpose         : Demonstrate HTML form elements
+                      and their CSS styling.
 
-<p class="intro">
+    Working:
+    1. Create text and email inputs.
+    2. Create password and number fields.
+    3. Demonstrate radio buttons and checkboxes.
+    4. Create a dropdown and textarea.
+    5. Apply focus and hover effects.
+    6. Create a responsive form layout.
 
-A simple responsive contact form created
-using HTML and CSS.
+    Learning Outcome:
+    Understand how to create and style user forms.
 
-</p>
+    Author          : Prince Sharma
+    Repository      : html-css-fundamentals
+    Module          : 10-forms
+    ==================================================
+    -->
 
-<div class="form-container">
+    <header class="page-header">
+        <h1>CSS Forms</h1>
+        <p>Learn how to create clean and user-friendly forms.</p>
+    </header>
 
-<form>
+    <main class="container">
 
-<label>Full Name</label>
+        <section class="form-card">
+            <h2>Student Registration Form</h2>
+            <p class="description">
+                Fill in the sample details to explore different
+                HTML form elements.
+            </p>
 
-<input
-type="text"
-placeholder="Enter your full name"
-required>
+            <form action="#" method="get">
 
-<label>Email Address</label>
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        required>
+                </div>
 
-<input
-type="email"
-placeholder="Enter your email"
-required>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+                </div>
 
-<label>Password</label>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter a password"
+                        required>
+                </div>
 
-<input
-type="password"
-placeholder="Enter password"
-required>
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input
+                        type="number"
+                        id="age"
+                        name="age"
+                        min="16"
+                        max="100"
+                        placeholder="Enter your age">
+                </div>
 
-<label>Course</label>
+                <div class="form-group">
+                    <label for="course">Select Course</label>
+                    <select id="course" name="course">
+                        <option value="">Choose a course</option>
+                        <option value="bca">BCA</option>
+                        <option value="btech">B.Tech</option>
+                        <option value="mca">MCA</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
 
-<select>
+                <fieldset class="form-group">
+                    <legend>Gender (Sample Options)</legend>
 
-<option>BCA</option>
+                    <div class="choice-group">
+                        <label>
+                            <input type="radio" name="gender" value="male">
+                            Male
+                        </label>
 
-<option>B.Tech</option>
+                        <label>
+                            <input type="radio" name="gender" value="female">
+                            Female
+                        </label>
 
-<option>MCA</option>
+                        <label>
+                            <input type="radio" name="gender" value="other">
+                            Other
+                        </label>
+                    </div>
+                </fieldset>
 
-<option>B.Sc</option>
+                <fieldset class="form-group">
+                    <legend>Skills</legend>
 
-</select>
+                    <div class="choice-group">
+                        <label>
+                            <input type="checkbox" name="skills" value="cpp">
+                            C++
+                        </label>
 
-<label>Message</label>
+                        <label>
+                            <input type="checkbox" name="skills" value="html">
+                            HTML
+                        </label>
 
-<textarea
-rows="5"
-placeholder="Write your message"></textarea>
+                        <label>
+                            <input type="checkbox" name="skills" value="css">
+                            CSS
+                        </label>
+                    </div>
+                </fieldset>
 
-<button type="submit">
+                <div class="form-group">
+                    <label for="message">Additional Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        placeholder="Write your message here"></textarea>
+                </div>
 
-Submit
+                <div class="form-group checkbox-row">
+                    <label>
+                        <input type="checkbox" name="terms" required>
+                        I agree to the sample terms and conditions.
+                    </label>
+                </div>
 
-</button>
+                <div class="button-group">
+                    <button type="submit">Submit Form</button>
+                    <button type="reset" class="reset-button">Reset</button>
+                </div>
 
-</form>
+            </form>
+        </section>
 
-</div>
+    </main>
+
+    <footer>
+        <p>CSS Forms | HTML & CSS Fundamentals</p>
+    </footer>
 
 </body>
-
 </html>
+
