@@ -1,216 +1,292 @@
-/*
-==================================================
-Title   : Responsive Landing Page
 
-Purpose :
-Demonstrate responsive webpage design.
+/* ==================================================
+   CSS Responsive Design
+   Module 11 - HTML & CSS Fundamentals
+   ================================================== */
 
-Working :
-1. Create Navigation.
-2. Create Hero Section.
-3. Create Responsive Cards.
-4. Apply Flexbox.
-5. Apply Media Queries.
-
-Learning Outcome :
-• Learn Responsive Design.
-• Understand Media Queries.
-• Build Mobile-Friendly Websites.
-
-Author      : Prince Sharma
-Repository  : html-css-fundamentals
-Module      : 11-responsive-design
-==================================================
-*/
-
-*{
-
-margin:0;
-
-padding:0;
-
-box-sizing:border-box;
-
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-
-font-family:Arial, Helvetica, sans-serif;
-
-background:#f4f4f4;
-
+html {
+    scroll-behavior: smooth;
 }
 
-nav{
-
-display:flex;
-
-justify-content:space-between;
-
-align-items:center;
-
-padding:20px 60px;
-
-background:#2c3e50;
-
-color:white;
-
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
 }
 
-nav ul{
+/* Header */
 
-display:flex;
-
-list-style:none;
-
-gap:20px;
-
+.header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
 }
 
-nav a{
-
-text-decoration:none;
-
-color:white;
-
+.header h1 {
+    font-size: 2.3rem;
+    margin-bottom: 8px;
 }
 
-.hero{
+/* Navigation */
 
-padding:80px;
-
-text-align:center;
-
-background:#3498db;
-
-color:white;
-
+.navbar {
+    background-color: #0f172a;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
 }
 
-.hero h1{
-
-font-size:45px;
-
-margin-bottom:20px;
-
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
 }
 
-.hero p{
-
-font-size:20px;
-
-margin-bottom:25px;
-
+.navbar a:hover {
+    background-color: #2563eb;
 }
 
-button{
+/* Main Container */
 
-padding:15px 30px;
-
-border:none;
-
-background:white;
-
-color:#3498db;
-
-font-size:18px;
-
-border-radius:6px;
-
-cursor:pointer;
-
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
 }
 
-.features{
+/* Hero */
 
-display:flex;
-
-justify-content:center;
-
-gap:25px;
-
-padding:50px;
-
-flex-wrap:wrap;
-
+.hero {
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
 
-.card{
-
-background:white;
-
-padding:25px;
-
-width:300px;
-
-border-radius:10px;
-
-box-shadow:0 5px 10px rgba(0,0,0,.15);
-
-text-align:center;
-
+.hero-content h2 {
+    color: #1d4ed8;
+    font-size: 2rem;
+    margin-bottom: 15px;
 }
 
-/* Tablet */
-
-@media(max-width:768px){
-
-nav{
-
-flex-direction:column;
-
-gap:15px;
-
+.hero-content p {
+    margin-bottom: 22px;
 }
 
-.hero{
-
-padding:50px 20px;
-
+.button {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 11px 20px;
+    border-radius: 6px;
 }
 
-.hero h1{
+/* Device Illustration */
 
-font-size:35px;
-
+.hero-visual {
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
 }
 
+.device {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #dbeafe;
+    border: 3px solid #2563eb;
+    border-radius: 8px;
+    color: #1e40af;
+    font-weight: bold;
+    padding: 12px;
 }
 
-/* Mobile */
-
-@media(max-width:480px){
-
-nav ul{
-
-flex-direction:column;
-
-text-align:center;
-
+.desktop {
+    width: 130px;
+    height: 100px;
 }
 
-.hero h1{
-
-font-size:28px;
-
+.tablet {
+    width: 80px;
+    height: 110px;
 }
 
-.hero p{
-
-font-size:16px;
-
+.mobile {
+    width: 48px;
+    height: 90px;
+    font-size: 0.7rem;
 }
 
-.features{
+/* Sections */
 
-padding:20px;
-
+.section {
+    margin-top: 35px;
 }
 
-.card{
-
-width:100%;
-
+.section h2 {
+    color: #1d4ed8;
+    margin-bottom: 18px;
+    font-size: 1.8rem;
 }
 
+/* Feature Grid */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
 }
+
+.feature-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-top: 4px solid #2563eb;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.feature-card h3 {
+    margin-bottom: 10px;
+}
+
+/* Device Section */
+
+.device-section,
+.about-section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.screen-indicator {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #dbeafe;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.desktop-label,
+.tablet-label,
+.mobile-label {
+    display: none;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 40px;
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Tablet Layout */
+
+@media (max-width: 900px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tablet-label {
+        display: inline;
+    }
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    .header h1 {
+        font-size: 1.7rem;
+    }
+
+    .navbar {
+        gap: 5px;
+    }
+
+    .navbar a {
+        padding: 7px 10px;
+        font-size: 0.9rem;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .hero {
+        padding: 25px 18px;
+    }
+
+    .hero-content h2 {
+        font-size: 1.6rem;
+    }
+
+    .hero-visual {
+        gap: 5px;
+    }
+
+    .desktop {
+        width: 105px;
+        height: 80px;
+    }
+
+    .tablet {
+        width: 65px;
+        height: 90px;
+    }
+
+    .mobile {
+        width: 42px;
+        height: 75px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mobile-label {
+        display: inline;
+    }
+
+    .desktop-label,
+    .tablet-label {
+        display: none;
+    }
+}
+
+/* Desktop Layout Indicator */
+
+@media (min-width: 901px) {
+    .desktop-label {
+        display: inline;
+    }
+}
+

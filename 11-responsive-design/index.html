@@ -1,131 +1,114 @@
-<!--
-==================================================
-Title   : Responsive Landing Page
-
-Purpose :
-Demonstrate responsive web design using
-HTML, CSS, Flexbox and Media Queries.
-
-Working :
-1. Create Navigation Bar.
-2. Create Hero Section.
-3. Add Responsive Layout.
-4. Display Feature Cards.
-5. Apply Media Queries.
-6. Automatically adapt layout for
-   Desktop, Tablet and Mobile.
-
-Learning Outcome :
-• Understand Responsive Web Design.
-• Learn Media Queries.
-• Build Mobile-Friendly Websites.
-• Create Professional Landing Pages.
-
-Author      : Prince Sharma
-Repository  : html-css-fundamentals
-Module      : 11-responsive-design
-==================================================
--->
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
-
-<title>Responsive Landing Page</title>
-
-<link rel="stylesheet" href="style.css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Responsive Design</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<nav>
+    <!--
+    ==================================================
+    Title           : CSS Responsive Design
+    Purpose         : Demonstrate responsive webpage layouts.
 
-<h2>HTML & CSS</h2>
+    Working:
+    1. Create a flexible page container.
+    2. Use flexible widths and images.
+    3. Demonstrate CSS media queries.
+    4. Adjust grid columns for screen sizes.
+    5. Change typography for smaller screens.
 
-<ul>
+    Learning Outcome:
+    Understand how to build layouts for different devices.
 
-<li><a href="#">Home</a></li>
+    Author          : Prince Sharma
+    Repository      : html-css-fundamentals
+    Module          : 11-responsive-design
+    ==================================================
+    -->
 
-<li><a href="#">About</a></li>
+    <header class="header">
+        <h1>Responsive Web Design</h1>
+        <p>One webpage, different screen sizes.</p>
+    </header>
 
-<li><a href="#">Services</a></li>
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#devices">Devices</a>
+        <a href="#about">About</a>
+    </nav>
 
-<li><a href="#">Contact</a></li>
+    <main class="container" id="home">
 
-</ul>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Design for Every Screen</h2>
+                <p>
+                    Responsive design helps webpages adjust
+                    to desktops, tablets and mobile phones.
+                </p>
+                <a href="#features" class="button">Explore Features</a>
+            </div>
 
-</nav>
+            <div class="hero-visual">
+                <div class="device desktop">Desktop</div>
+                <div class="device tablet">Tablet</div>
+                <div class="device mobile">Mobile</div>
+            </div>
+        </section>
 
-<section class="hero">
+        <section class="section" id="features">
+            <h2>Responsive Design Features</h2>
 
-<div>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <h3>Flexible Layout</h3>
+                    <p>Uses flexible widths to adapt to available space.</p>
+                </article>
 
-<h1>Responsive Web Design</h1>
+                <article class="feature-card">
+                    <h3>Media Queries</h3>
+                    <p>Apply different CSS rules at different screen widths.</p>
+                </article>
 
-<p>
+                <article class="feature-card">
+                    <h3>Flexible Images</h3>
+                    <p>Images resize to fit their containers.</p>
+                </article>
+            </div>
+        </section>
 
-Build websites that automatically adjust
-to desktop, tablet and mobile devices.
+        <section class="section device-section" id="devices">
+            <h2>Test Different Screen Sizes</h2>
+            <p>
+                Resize your browser window and observe how
+                the layout changes.
+            </p>
+            <div class="screen-indicator">
+                <span class="desktop-label">Desktop Layout</span>
+                <span class="tablet-label">Tablet Layout</span>
+                <span class="mobile-label">Mobile Layout</span>
+            </div>
+        </section>
 
-</p>
+        <section class="section about-section" id="about">
+            <h2>Why Responsive Design?</h2>
+            <p>
+                A responsive website provides a better viewing
+                experience across different devices without
+                requiring a separate webpage for each device.
+            </p>
+        </section>
 
-<button>
+    </main>
 
-Get Started
-
-</button>
-
-</div>
-
-</section>
-
-<section class="features">
-
-<div class="card">
-
-<h2>Responsive</h2>
-
-<p>
-
-Works on every screen size.
-
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>Modern</h2>
-
-<p>
-
-Clean and attractive layouts.
-
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>Fast</h2>
-
-<p>
-
-Optimized user experience.
-
-</p>
-
-</div>
-
-</section>
+    <footer>
+        <p>CSS Responsive Design | HTML & CSS Fundamentals</p>
+    </footer>
 
 </body>
-
 </html>
