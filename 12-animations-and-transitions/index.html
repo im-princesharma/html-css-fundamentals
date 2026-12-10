@@ -1,63 +1,96 @@
+
 <!--
 ==================================================
-Title   : CSS Animations and Transitions
+Title           : CSS Animations and Transitions
+Purpose         : Demonstrate CSS transitions and animations.
+Working         :
+1. Apply hover transitions.
+2. Change element scale and color.
+3. Create keyframe animations.
+4. Demonstrate fade, slide, and pulse effects.
 
-Purpose :
-Demonstrate CSS transition, transform and
-animation properties.
-
-Working :
-1. Create animated button.
-2. Apply hover transition.
-3. Create rotating box.
-4. Apply keyframe animation.
-5. Observe smooth effects.
-
-Learning Outcome :
-• Learn CSS Transitions.
-• Learn CSS Transform.
-• Learn CSS Animations.
-• Build interactive webpages.
-
-Author      : Prince Sharma
-Repository  : html-css-fundamentals
-Module      : 12-animations-and-transitions
+Learning Outcome: Understand CSS transitions, transforms,
+                  keyframes, and animation properties.
+Author          : Prince Sharma
+Repository      : html-css-fundamentals
+Module          : 12
 ==================================================
 -->
 
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
-
-<title>CSS Animations</title>
-
-<link rel="stylesheet" href="style.css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animations and Transitions</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<h1>CSS Animations & Transitions</h1>
+    <header class="page-header">
+        <h1>CSS Animations and Transitions</h1>
+        <p>Learn how CSS makes webpages interactive and dynamic.</p>
+    </header>
 
-<button>
+    <main class="container">
 
-Hover Me
+        <section class="demo-section">
+            <h2>1. CSS Transition</h2>
+            <p>Move your mouse over the box to see the transition.</p>
+            <div class="demo-box transition-box">
+                Hover Me
+            </div>
+        </section>
 
-</button>
+        <section class="demo-section">
+            <h2>2. Transform Effects</h2>
+            <p>Hover over each box to see different transform effects.</p>
 
-<div class="box">
+            <div class="demo-grid">
+                <div class="demo-box scale-box">Scale</div>
+                <div class="demo-box rotate-box">Rotate</div>
+                <div class="demo-box move-box">Move</div>
+            </div>
+        </section>
 
-Animated Box
+        <section class="demo-section">
+            <h2>3. Fade Animation</h2>
+            <p>This box continuously fades in and out.</p>
+            <div class="demo-box fade-box">Fade Effect</div>
+        </section>
 
-</div>
+        <section class="demo-section">
+            <h2>4. Slide Animation</h2>
+            <p>This element moves horizontally.</p>
+            <div class="slide-track">
+                <div class="demo-box slide-box">Sliding</div>
+            </div>
+        </section>
+
+        <section class="demo-section">
+            <h2>5. Pulse Animation</h2>
+            <p>This box repeatedly changes its size.</p>
+            <div class="demo-box pulse-box">Pulse Effect</div>
+        </section>
+
+        <section class="demo-section">
+            <h2>6. Animation Properties</h2>
+            <ul>
+                <li><strong>animation-name:</strong> Defines the animation.</li>
+                <li><strong>animation-duration:</strong> Sets its duration.</li>
+                <li><strong>animation-delay:</strong> Sets when it starts.</li>
+                <li><strong>animation-iteration-count:</strong> Sets repetitions.</li>
+                <li><strong>animation-timing-function:</strong> Controls animation speed.</li>
+                <li><strong>@keyframes:</strong> Defines animation stages.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CSS Learning Project | Module 12 | Prince Sharma</p>
+    </footer>
 
 </body>
-
 </html>
+
